@@ -2,7 +2,7 @@
 
 Dashboard ini saya buat untuk tugas visualisasi data. Isinya tentang produk skincare yang dijual di Indonesia: kategori apa yang paling banyak, harganya berapa, dan kandungan apa yang paling sering dipakai.
 
-**Link dashboard:** (isi link Vercel di sini)
+**Link dashboard:** https://dashboard-skincare-teal.vercel.app/
 
 ![Tampilan di desktop](screenshots/desktop.png)
 
