@@ -1,0 +1,347 @@
+:root {
+  color-scheme: light;
+  --krem: #fffaf9;
+  --pink: #fbecee;
+  --pink-garis: #ecc9d1;
+  --teks: #4a2433;
+  --teks-samar: #7d5564;
+  --anggur: #8e2c50;
+  --judul: "Gilda Display", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--krem);
+  color: var(--teks);
+  font-family: "Jost", "Segoe UI", Arial, sans-serif;
+  font-size: 1.06rem;
+  line-height: 1.55;
+}
+
+.isi {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: var(--judul);
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+/* pembuka */
+.pembuka {
+  background: var(--pink);
+}
+
+.pembuka-isi {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding-top: 48px;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5.8vw, 4.5rem);
+  line-height: 1.08;
+}
+
+.pembuka p {
+  max-width: 44ch;
+  margin: 24px 0 0;
+  color: var(--teks-samar);
+  font-size: 1.2rem;
+}
+
+.gambar {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  justify-self: end;
+}
+
+/* bagian grafik */
+.bagian {
+  padding: 84px 0;
+}
+
+.merah-muda {
+  background: var(--pink);
+}
+
+.dua-kolom {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.komposisi {
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  line-height: 1.2;
+}
+
+.teks p {
+  max-width: 56ch;
+  margin: 14px 0 0;
+  color: var(--teks-samar);
+}
+
+.kanvas {
+  position: relative;
+  min-width: 0;
+  height: 360px;
+}
+
+.kanvas.pie {
+  height: 420px;
+}
+
+.kanvas.tinggi {
+  height: 400px;
+  margin-top: 32px;
+}
+
+/* legenda pie */
+.legenda {
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legenda li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--pink-garis);
+}
+
+.legenda i {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.legenda b {
+  margin-left: auto;
+  font-family: var(--judul);
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+/* pilihan kategori */
+.pilihan {
+  display: flex;
+  gap: 28px;
+  margin: 30px 0 44px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--pink-garis);
+}
+
+.pilihan button {
+  flex: none;
+  min-height: 46px;
+  padding: 0 2px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--teks-samar);
+  font: inherit;
+  cursor: pointer;
+}
+
+.pilihan button:hover {
+  color: var(--anggur);
+}
+
+.pilihan button[aria-pressed="true"] {
+  border-bottom-color: var(--anggur);
+  color: var(--anggur);
+  font-weight: 500;
+}
+
+button:focus-visible,
+summary:focus-visible,
+a:focus-visible,
+.gulir:focus-visible {
+  outline: 2px solid var(--anggur);
+  outline-offset: -2px;
+}
+
+/* angka ringkasan */
+.kandungan {
+  align-items: start;
+}
+
+.ringkasan {
+  margin: 0;
+}
+
+.ringkasan div {
+  padding: 0 0 22px;
+}
+
+.ringkasan dt {
+  color: var(--teks-samar);
+}
+
+.ringkasan dd {
+  margin: 0;
+  font-family: var(--judul);
+  font-size: 2.3rem;
+  line-height: 1.2;
+}
+
+.keterangan {
+  margin: 0 0 14px;
+}
+
+/* tabel */
+.tabel {
+  margin-top: 56px;
+  border-top: 1px solid var(--pink-garis);
+  border-bottom: 1px solid var(--pink-garis);
+}
+
+.tabel summary {
+  padding: 18px 0;
+  cursor: pointer;
+}
+
+.gulir {
+  overflow-x: auto;
+  padding-bottom: 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96rem;
+  font-variant-numeric: tabular-nums;
+}
+
+table + table {
+  margin-top: 32px;
+}
+
+caption {
+  padding-bottom: 8px;
+  font-family: var(--judul);
+  font-size: 1.2rem;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--pink-garis);
+  text-align: right;
+  white-space: nowrap;
+}
+
+th {
+  font-weight: 500;
+}
+
+th:first-child,
+td:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+
+footer {
+  color: var(--teks-samar);
+  font-size: 0.96rem;
+}
+
+footer p {
+  max-width: 75ch;
+  margin: 28px 0 48px;
+}
+
+footer a {
+  color: var(--anggur);
+}
+
+/* tablet dan HP */
+@media (max-width: 800px) {
+  .isi {
+    padding: 0 20px;
+  }
+
+  .pembuka-isi {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 40px;
+  }
+
+  .pembuka p {
+    margin-top: 16px;
+    font-size: 1.1rem;
+  }
+
+  .gambar {
+    max-width: 270px;
+    justify-self: center;
+  }
+
+  .bagian {
+    padding: 56px 0;
+  }
+
+  .dua-kolom,
+  .komposisi {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  /* di HP judul dulu baru grafiknya */
+  .komposisi .teks {
+    display: contents;
+  }
+
+  .komposisi h2 {
+    order: -2;
+  }
+
+  .komposisi .teks p {
+    order: -1;
+    margin-top: -14px;
+  }
+
+  .legenda {
+    margin-top: 0;
+  }
+
+  .kanvas.pie {
+    height: 320px;
+  }
+
+  .ringkasan {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+  }
+
+  .ringkasan dd {
+    font-size: 1.75rem;
+  }
+
+  .ringkasan dt {
+    font-size: 0.96rem;
+  }
+}
