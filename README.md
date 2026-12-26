@@ -1,6 +1,6 @@
 # Dashboard Produk Skincare di Indonesia 2025
 
-Dashboard ini saya buat untuk tugas visualisasi data. Isinya tentang produk skincare yang dijual di Indonesia: kategori apa yang paling banyak, harganya berapa, dan kandungan apa yang paling sering dipakai.
+Dashboard yang saya saya buat untuk tugas visualisasi data, isinya tentang produk skincare yang dijual di Indonesia dengan kategori apa yang paling banyak, harganya berapa, dan kandungan apa yang paling sering dipakai.
 
 **Link dashboard:** https://dashboard-skincare-teal.vercel.app/
 
